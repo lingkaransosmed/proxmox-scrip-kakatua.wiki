@@ -8,4 +8,4 @@ Install VM instan
 - Setelah Selesai Install 
 - Buka Cloud-Init di Bawah Hardware Setup user,password,DNS,IP
 
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/vm/ubuntu2404-vm.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/lingkaransosmed/proxmox-scrip-kakatua/refs/heads/main/vm-ubuntu24.04-proxmox.sh)"
