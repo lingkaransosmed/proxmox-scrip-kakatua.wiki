@@ -1,7 +1,7 @@
 Welcome to the proxmox-scrip-kakatua wiki!
 ==========================================
 
-![alt](url)
+
 
 Install VM instan
 - Jalankan di Host Proxmox/Node
